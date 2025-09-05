@@ -33,7 +33,7 @@ const App = () => {
   }, [i18n.language]);
 
   return (
-    <BrowserRouter>
+    <BrowserRouter> 
     <ToastContainer />
     <Nav changeLanguage={changeLanguage} />  {/* ✅ تمرير changeLanguage إلى Navbar */}
     <Routes>
